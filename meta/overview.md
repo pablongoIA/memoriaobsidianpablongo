@@ -1,24 +1,24 @@
 ---
 schema_version: 1
 generated_by: mcp-markdown-vault
-generated_at: 2026-05-25T23:36:22.961Z
+generated_at: 2026-05-25T23:47:07.623Z
 managed_by: auto
-vault_scope: "13 markdown files — in 00 Meta/, 01 Inbox/, 02 Topics/, 03 MOCs/ — topics: status/seed, status/evergreen, status/growth"
+vault_scope: "24 markdown files — in 02 Topics/, 00 Meta/, 01 Inbox/, 03 MOCs/ — topics: status/seed, status/growth, status/evergreen"
 ---
 
 # Vault Overview
 
 ## Statistics
 
-- **Total files**: 13
+- **Total files**: 24
 - **Directories**: 8
 
 ## Top Directories
 
+- `02 Topics/` — 11 files
 - `00 Meta/` — 4 files
 - `01 Inbox/` — 2 files
-- `02 Topics/` — 1 files
-- `03 MOCs/` — 1 files
+- `03 MOCs/` — 2 files
 - `04 Projects/` — 1 files
 - `05 Areas/` — 1 files
 - `06 Resources/` — 1 files
@@ -26,9 +26,9 @@ vault_scope: "13 markdown files — in 00 Meta/, 01 Inbox/, 02 Topics/, 03 MOCs/
 
 ## Common Tags
 
-- `status/seed` (10)
-- `status/evergreen` (1)
-- `status/growth` (1)
+- `status/seed` (12)
+- `status/growth` (7)
+- `status/evergreen` (4)
 
 ## Recent Note Titles
 
@@ -38,6 +38,6 @@ vault_scope: "13 markdown files — in 00 Meta/, 01 Inbox/, 02 Topics/, 03 MOCs/
 - Templates
 - Inbox
 - Topics
-- MOCs
-- Projects
-- Areas
+- Barbería
+- Bóveda de Obsidian del sistema
+- Camilo
