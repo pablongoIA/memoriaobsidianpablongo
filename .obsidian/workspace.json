@@ -194,8 +194,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "60c089b74e10a259",
+  "active": "8aa112df6fc80d59",
   "lastOpenFiles": [
+    "01 Inbox/2026-05-27.md",
     "01 Inbox/prueba.md",
     "00 Meta/Templates/_Index.md",
     "06 Resources/_Index.md",
@@ -230,7 +231,6 @@
     "00 Meta/Templates",
     "00 Meta/Attachments",
     "00 Meta",
-    "README.md",
-    "meta/contract.md"
+    "README.md"
   ]
 }
