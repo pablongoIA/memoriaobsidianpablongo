@@ -1,22 +1,22 @@
 ---
 schema_version: 1
 generated_by: mcp-markdown-vault
-generated_at: 2026-05-30T04:50:28.097Z
+generated_at: 2026-06-09T05:00:17.182Z
 managed_by: auto
-vault_scope: "28 markdown files — in 02 Topics/, 01 Inbox/, 00 Meta/, 03 MOCs/ — topics: status/seed, status/growth, status/evergreen, status/daily"
+vault_scope: "29 markdown files — in 02 Topics/, 01 Inbox/, 00 Meta/, 03 MOCs/ — topics: status/seed, status/growth, status/evergreen, status/daily"
 ---
 
 # Vault Overview
 
 ## Statistics
 
-- **Total files**: 28
+- **Total files**: 29
 - **Directories**: 8
 
 ## Top Directories
 
 - `02 Topics/` — 11 files
-- `01 Inbox/` — 5 files
+- `01 Inbox/` — 6 files
 - `00 Meta/` — 4 files
 - `03 MOCs/` — 2 files
 - `04 Projects/` — 1 files
@@ -29,7 +29,7 @@ vault_scope: "28 markdown files — in 02 Topics/, 01 Inbox/, 00 Meta/, 03 MOCs/
 - `status/seed` (13)
 - `status/growth` (7)
 - `status/evergreen` (4)
-- `status/daily` (2)
+- `status/daily` (3)
 
 ## Recent Note Titles
 
@@ -41,4 +41,4 @@ vault_scope: "28 markdown files — in 02 Topics/, 01 Inbox/, 00 Meta/, 03 MOCs/
 - 2026-05-27
 - 2026-05-28
 - 2026-05-29
-- Topics
+- 2026-06-04
