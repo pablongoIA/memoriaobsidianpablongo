@@ -11,10 +11,14 @@
             "id": "60c089b74e10a259",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Vista gráfica"
+              "type": "markdown",
+              "state": {
+                "file": "01 Inbox/2026-05-27.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-05-27"
             }
           }
         ]
@@ -190,8 +194,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8aa112df6fc80d59",
+  "active": "60c089b74e10a259",
   "lastOpenFiles": [
+    "05 Areas/Publicaciones/2026-06-13 La IA que dio MIEDO.md",
+    "05 Areas/Publicaciones",
+    "02 Topics/Flujo de Publicación pablongo dev.md",
+    "02 Topics/Estado del Sistema Junio 2026.md",
+    "02 Topics/Design System pablongo dev.md",
+    "00 Meta/_Vault Map.md",
+    "07 Archives.md",
+    "05 Areas.md",
+    "02 Topics/Perfil de trabajo de Pablo.md",
     "01 Inbox/2026-06-04.md",
     "01 Inbox/2026-05-29.md",
     "05 Areas/_Index.md",
@@ -210,14 +223,6 @@
     "00 Meta/Templates/_Index.md",
     "06 Resources/_Index.md",
     "00 Meta/_Index.md",
-    "03 MOCs/Sistema de memoria personal.md",
-    "02 Topics/Viña del Mar.md",
-    "02 Topics/Proyectos activos del sistema.md",
-    "02 Topics/Perfil de trabajo de Pablo.md",
-    "02 Topics/Pablo Henríquez Subiabre.md",
-    "02 Topics/NotebookLM como memoria persistente.md",
-    "02 Topics/Klipo.md",
-    "02 Topics/Camilo.md",
     "07 Archives",
     "06 Resources",
     "05 Areas",
@@ -226,7 +231,6 @@
     "02 Topics",
     "01 Inbox",
     "00 Meta/Templates",
-    "00 Meta/Attachments",
-    "00 Meta"
+    "00 Meta/Attachments"
   ]
 }
