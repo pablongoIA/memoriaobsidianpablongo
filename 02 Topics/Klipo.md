@@ -1,6 +1,11 @@
 ---
 tags:
   - status/growth
+aliases:
+  - Klipo.io
+  - IA Automatización Educación
+  - OTEC
+  - Kolmenas
 created: 2026-05-26T01:46:33+02:00
 ---
 
@@ -10,6 +15,8 @@ Proyecto principal actual del sistema, orientado a IA, automatización y educaci
 
 ## Herramientas
 - [[Fernanda Bot]] — Bot de Telegram para captación de leads (@ferklipobot)
+- [[n8n Klipo]] — Plataforma de automatización
+- [[Romina]] — Orquestadora de agentes (Hermes)
 
 ## Relaciones
 - [[Perfil de trabajo de Pablo]]

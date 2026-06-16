@@ -1,6 +1,9 @@
 ---
 tags:
   - status/seed
+aliases:
+  - Viña
+  - Quinta Región
 created: 2026-05-26T01:46:33+02:00
 ---
 
