@@ -16,6 +16,7 @@ Red plana de conocimiento atómico. Aquí cada nota representa una sola idea y n
 - [[Pablo Henríquez Subiabre]]
 - [[Viña del Mar]]
 - [[Klipo]]
+- [[Fernanda Bot]]
 - [[Sushi]]
 - [[Barbería]]
 - [[Camilo]]
