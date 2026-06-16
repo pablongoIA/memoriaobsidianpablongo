@@ -1,5 +1,6 @@
 ---
-tags: [klipo, bot, telegram, n8n, lead-capture, servicio-al-cliente]
+tags: [klipo, bot, telegram, n8n, lead-capture, servicio-al-cliente, lead-agent]
+aliases: [Fernanda Bot, ferklipobot, Bot Captación Klipo, Lead Agent Klipo]
 created: 2026-06-17
 author: Pablongo
 ---

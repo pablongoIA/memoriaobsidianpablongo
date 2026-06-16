@@ -1,6 +1,11 @@
 ---
 tags:
   - status/evergreen
+aliases:
+  - Pablo
+  - Pablongo
+  - Product Engineer
+  - Venture Builder
 created: 2026-05-26T01:46:33+02:00
 ---
 
