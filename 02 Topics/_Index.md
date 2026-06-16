@@ -19,6 +19,7 @@ Red plana de conocimiento atómico. Aquí cada nota representa una sola idea y n
 - [[Romina]]
 - [[n8n Klipo]]
 - [[Fernanda Bot]]
+- [[Chatwoot Camilo]]
 - [[Sushi]]
 - [[Barbería]]
 - [[Camilo]]

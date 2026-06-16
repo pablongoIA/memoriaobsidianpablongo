@@ -27,6 +27,7 @@ Propuesta de cursos de inteligencia artificial para Camilo. Incluye:
 *Estado:* Pendiente enviar propuesta formal.
 
 ## Conexiones
+- [[Chatwoot Camilo]] — Bot de atención multicanal
 - [[Klipo]] — Proveedor de cursos IA
 - [[n8n Klipo]] — Infraestructura de automatización
 - [[Proyectos activos del sistema]]
