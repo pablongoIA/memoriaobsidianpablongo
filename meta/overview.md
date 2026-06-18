@@ -1,16 +1,16 @@
 ---
 schema_version: 1
 generated_by: mcp-markdown-vault
-generated_at: 2026-06-16T23:06:52.130Z
+generated_at: 2026-06-18T04:16:41.868Z
 managed_by: auto
-vault_scope: "39 markdown files — in 02 Topics/, 01 Inbox/, 00 Meta/, 03 MOCs/ — topics: status/seed, status/growth, klipo, n8n"
+vault_scope: "40 markdown files — in 02 Topics/, 01 Inbox/, 00 Meta/, 03 MOCs/ — topics: status/seed, status/growth, klipo, n8n"
 ---
 
 # Vault Overview
 
 ## Statistics
 
-- **Total files**: 39
+- **Total files**: 40
 - **Directories**: 8
 
 ## Top Directories
