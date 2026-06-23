@@ -23,5 +23,7 @@ Red plana de conocimiento atómico. Aquí cada nota representa una sola idea y n
 - [[Sushi]]
 - [[Barbería]]
 - [[Camilo]]
+- [[OTEC Mindset]]
+- [[Germán]]
 
 Enlaces: [[03 MOCs]] · [[00 Meta/_Vault Map|Vault Map]] · [[01 Inbox/_Index|Inbox]]

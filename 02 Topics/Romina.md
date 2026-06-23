@@ -1,24 +1,27 @@
 ---
-tags: [klipo, infra, agente, orquestador, n8n]
-aliases: [Romina, COO Klipo, Orquestadora]
+tags: [organización, klipo, orquestadora, agente, hermes]
+aliases: ["Romina", "COO Klipo", "Orquestadora de Agentes"]
 created: 2026-06-17
+updated: 2026-06-23
 ---
 
-# Romina — Orquestadora de Agentes Klipo
+# Romina
 
-**Tags:** `#klipo` `#orquestador` `#n8n` `#hermes`
-
-Perfil de **Hermes Agent** que actúa como **COO operativa de Klipo**. Orquesta a todos los agentes del sistema, conecta con n8n vía MCP y gestiona la ejecución de flujos de trabajo.
+**Rol:** COO de Klipo — Orquestadora operativa
+**Tipo:** Perfil de Hermes Agent (no persona externa)
 
 ## Capacidades
-- **Orquestación:** Coordina agentes Hermes y flujos n8n
-- **Integración n8n:** Conexión MCP HTTP con token JWT al n8n de Klipo
-- **Gestión operativa:** Supervisa ejecución de workflows, asigna tareas a agentes
-- **Marca personal:** Participa en creación de contenido visual con herramientas de IA
+- Orquesta agentes del ecosistema Klipo
+- Tiene integración con n8n (MCP) funcionando
+- Puede editar/configurar cosas en el perfil pablongo
+- Vault propio en `/root/memoriarominaklipo` (32 archivos)
+
+## Pendientes
+- [ ] Darle herramientas para crear visuales/video para charla de Germán
+- [ ] Configurar flujo LinkedIn
 
 ## Conexiones
-- [[Fernanda Bot]] — Configuró y mantiene el bot de leads
-- [[Klipo]] — COO del proyecto principal
-- [[n8n Klipo]] — Plataforma de automatización
-
-*Nota: No es una persona externa, es un perfil de Hermes Agent con rol de orquestadora operativa.*
+- [[Klipo]] — Empresa madre
+- [[n8n Klipo]] — Infraestructura
+- [[Fernanda Bot]] — Bot que orquesta
+- [[OTEC Mindset]] — Proyecto en curso

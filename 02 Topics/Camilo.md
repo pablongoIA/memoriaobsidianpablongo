@@ -1,33 +1,35 @@
 ---
-tags: [cliente, inmobiliaria, gestion, pendiente]
-aliases: [Camilo Inmobiliaria, Camilo Gestión, Chatwoot Camilo, Cursos IA Camilo]
-created: 2026-05-26
-updated: 2026-06-17
+tags: [proyecto, camilo, inmobiliaria, cursos, robot, chatwoot]
+aliases: ["Camilo Gestión Inmobiliaria", "Chatwoot Camilo", "Cursos Camilo", "Camilo Pérez"]
+created: 2026-05-15
+updated: 2026-06-23
 ---
 
-# Camilo — Cliente Inmobiliario
+# Camilo
 
-**Tags:** `#cliente` `#inmobiliaria` `#gestión` `#chatwoot` `#cursos-ia`
+## Datos
+**Nombre completo:** Camilo Ignacio Pérez Fuentes
+**RUT:** 16.362.052-9
+**Rol:** Representante legal de Mindset OTEC SpA
 
-Cliente/frente de trabajo con dos líneas activas:
+## Proyectos activos
 
-## 🏠 Gestión Inmobiliaria
-Sistema de gestión para su negocio inmobiliario. Se planificó conectarlo con:
-- **Chatwoot** como plataforma de atención al cliente multicanal
-- **n8n** como backend con generación de tickets automáticos
-- Token de atención en n8n
+### 🏢 Programa de gestión inmobiliaria
+- Idea definida, falta pasarla a una IA de programación
+- Pendiente: bot Chatwoot + n8n + Meta WhatsApp
 
-*Estado:* Pendiente de implementar — la idea ya está definida, falta pasarla a código.
+### 🎓 Cursos IA
+- Propuesta lista para enviar
+- OTEC ya en marcha → [[OTEC Mindset]]
 
-## 🎓 Cursos IA
-Propuesta de cursos de inteligencia artificial para Camilo. Incluye:
-- Cursos OTEC vía Klipo
-- Capacitación en IA aplicada a gestión inmobiliaria
-
-*Estado:* Pendiente enviar propuesta formal.
+### 🤖 Bot atención multicanal (Chatwoot)
+- Conectar Meta (WhatsApp Business API) a Chatwoot
+- n8n como backend de lógica
+- Generar tickets de atención
+- Pendiente de implementar
 
 ## Conexiones
-- [[Chatwoot Camilo]] — Bot de atención multicanal
+- [[OTEC Mindset]] — Es el representante legal
 - [[Klipo]] — Proveedor de cursos IA
 - [[n8n Klipo]] — Infraestructura de automatización
-- [[Proyectos activos del sistema]]
+- [[Germán]] — Stakeholder

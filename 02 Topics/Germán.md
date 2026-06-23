@@ -1,0 +1,21 @@
+---
+tags: [cliente, otec, mindset, germán]
+aliases: ["Germán"]
+created: 2026-06-23
+updated: 2026-06-23
+---
+
+# Germán
+
+## Rol
+Stakeholder de OTEC Mindset / Klipo. German redujo su participación en Klipo.
+
+## Pendientes
+- [ ] **🔴 Contactarlo** — BLOQUEANTE para OTEC
+- [ ] Visuales/video para su charla (vía [[Romina]])
+- [ ] Agente WhatsApp para enviarle (Meta → Chatwoot)
+
+## Conexiones
+- [[OTEC Mindset]] — Proyecto principal
+- [[Klipo]] — Antiguo proyecto conjunto
+- [[Camilo]] — Representante legal OTEC
