@@ -11,7 +11,7 @@ updated: 2026-06-23
 Stakeholder de OTEC Mindset / Klipo. German redujo su participación en Klipo.
 
 ## Pendientes
-- [ ] **🔴 Contactarlo** — BLOQUEANTE para OTEC
+- [ ] **🔴 Coordinar con Germán** — Actualizar planner de Klipo y ponerse al día
 - [ ] Visuales/video para su charla (vía [[Romina]])
 - [ ] Agente WhatsApp para enviarle (Meta → Chatwoot)
 

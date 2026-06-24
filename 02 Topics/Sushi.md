@@ -9,8 +9,8 @@ updated: 2026-06-23
 
 ## Cliente
 **Contacto:** Carlos
-**Estado:** ~90% — a la espera de comentarios del cliente
-**Próxima reunión:** **Miércoles 25 junio 2026**
+**Estado:** ~90% — a la espera de **fotos del local/bebidas** que Don Carlos debe enviar
+**Proyecto detenido** hasta recibir las fotos
 
 ## Pendientes activos
 - [ ] **KDS** — Sistema de pantalla para cocina (investigar impresora)

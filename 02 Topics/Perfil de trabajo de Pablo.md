@@ -15,9 +15,10 @@ created: 2026-05-26T01:46:33+02:00
 - Puede cambiar de provider de IA con frecuencia, pero espera conservar automatizaciones y memoria.
 
 ## Foco actual
-- [[Klipo]] como foco principal.
+- [[Klipo]] como foco principal — Romina ya con herramientas visuales.
+- **Beca Google 2026 ganada** → Estudiando [[Automatización de TI con Python]] (Certificado Profesional Google).
 - Interés sostenido en diseño de producto, automatización, educación, negocio y ventas.
-- Búsqueda de un sistema personal de memoria/agente confiable.
+- Búsqueda de trabajo part-time: picker o rubro tecnología.
 
 ## Relaciones
 - [[Sistema de memoria personal]]
