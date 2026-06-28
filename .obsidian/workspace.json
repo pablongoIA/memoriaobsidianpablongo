@@ -74,7 +74,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "bba89c4fa448e831",
@@ -190,8 +191,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8aa112df6fc80d59",
+  "active": "60c089b74e10a259",
   "lastOpenFiles": [
+    "01 Inbox/_Index.md",
+    "01 Inbox",
+    "Pablo - Perfil de Trabajo.md",
+    "Klipo - Busco Socio Comercial.md",
+    "Pablo - Gestión CV y Búsqueda Laboral.md",
     "n8n - Automatización Klipo.md",
     "_meta/Projects.md",
     "_meta/overview.md",
@@ -205,20 +211,16 @@
     "Romina - COO Klipo.md",
     "Publicación - La IA que dio MIEDO.md",
     "Pablo - Yo.md",
-    "Pablo - Perfil de Trabajo.md",
     "Obsidian Vault - Este Mismo.md",
     "OTEC Mindset - Proyecto.md",
     "NotebookLM - Memoria Persistente.md",
     "MOC - Sistema de Memoria Personal.md",
     "MOC - Proyectos Activos.md",
     "Klipo - Proyecto Principal.md",
-    "Klipo - Busco Socio Comercial.md",
     "Germán - Stakeholder Klipo.md",
     "Flujo - Publicación pablongo.dev.md",
     "Fernanda Bot - Lead Capture Klipo.md",
     "Diario - Prueba.md",
-    "Diario - 2026-06-04.md",
-    "Diario - 2026-05-29.md",
     "05 Areas/Publicaciones",
     "07 Archives",
     "06 Resources",
@@ -226,7 +228,6 @@
     "04 Projects",
     "03 MOCs",
     "02 Topics",
-    "01 Inbox",
     "00 Meta/Templates"
   ]
 }
